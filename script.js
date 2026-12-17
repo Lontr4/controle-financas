@@ -132,6 +132,7 @@ const i18n = {
         btnCheckout: "Concluir e Lançar Gasto",
         modeStandard: "Lista Padrão",
         modeRooms: "Por Cômodos (Extra)",
+        modeHealth: "IMC & Dieta",
         filterChecked: "Mostrar só marcados",
         optStatusPaid: "✅ Pago / Concluído",
         optStatusPending: "⏳ Pendente",
@@ -141,7 +142,23 @@ const i18n = {
         btnCreateRoom: "Criar Cômodo",
         emptyShopList: "Nenhum produto cadastrado ainda.",
         emptyRoomItems: "Nenhum produto neste cômodo.",
+        shopNamePlaceholder: "Nome do produto (ex: Arroz, Leite...)",
+        shopPricePlaceholder: "Preço (opcional)",
+        newRoomPlaceholder: "Ex: Cozinha, Varanda, Escritório, Garagem...",
         quickAddPlaceholder: "+ Produto neste cômodo...",
+        bmiTitle: "Calculadora de IMC",
+        bmiSub: "Calcule seu Índice de Massa Corporal e acompanhe sua evolução",
+        bmiWeight: "Peso (kg)",
+        bmiHeight: "Altura (cm)",
+        btnCalcBmi: "Calcular IMC",
+        bmiResultLbl: "Seu IMC",
+        dietTitle: "Registro de Dieta",
+        dietSub: "Anote suas refeições e calorias diárias",
+        dietTotalToday: "Total Hoje",
+        dietFoodPlaceholder: "Alimento (ex: Frango grelhado, arroz...)",
+        btnAddDiet: "Adicionar",
+        emptyDietList: "Nenhuma refeição registrada ainda.",
+        meals: { breakfast: "Café da manhã", lunch: "Almoço", snack: "Lanche", dinner: "Jantar" },
         monthsShort: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'],
         categories: { 1: "Aluguel", 2: "Gás", 3: "Energia", 4: "Internet Celular", 5: "Internet Casa", 6: "Água", 7: "Saúde", 8: "Alimentação", 9: "Academia", 10: "Escola", 11: "Entrada / Salário", 12: "Hobby / Lazer", 13: "Outros" },
         methods: { 1: "Cartão de Crédito", 2: "Dinheiro", 3: "Transferência Bancária" }
@@ -158,9 +175,6 @@ const i18n = {
         allMonths: "All Months",
         cardBalance: "Total Balance",
         cardIncome: "Total Income",
-        shopNamePlaceholder: "Product name (e.g., Rice, Milk...)",
-        shopPricePlaceholder: "Price (optional)",
-        newRoomPlaceholder: "E.g., Kitchen, Balcony, Office, Garage...",
         cardExpense: "Total Expenses",
         subIncome: "Inflow for period",
         subExpense: "Outflow for period",
@@ -254,6 +268,7 @@ const i18n = {
         btnCheckout: "Finish & Log Expense",
         modeStandard: "Standard List",
         modeRooms: "By Rooms (Extra)",
+        modeHealth: "BMI & Diet",
         filterChecked: "Show checked only",
         filterAllItems: "Show all items",
         btnAddItem: "Add",
@@ -261,7 +276,29 @@ const i18n = {
         btnCreateRoom: "Create Room",
         emptyShopList: "No products added yet.",
         emptyRoomItems: "No products in this room.",
+        shopNamePlaceholder: "Product name (e.g., Rice, Milk...)",
+        shopPricePlaceholder: "Price (optional)",
+        newRoomPlaceholder: "E.g., Kitchen, Balcony, Office, Garage...",
         quickAddPlaceholder: "+ Add item to room...",
+        bmiTitle: "BMI Calculator",
+        bmiSub: "Calculate your Body Mass Index and track your progress",
+        bmiWeight: "Weight (kg)",
+        bmiHeight: "Height (cm)",
+        btnCalcBmi: "Calculate BMI",
+        bmiResultLbl: "Your BMI",
+        bmiUnderweight: "Underweight",
+        bmiNormal: "Normal weight",
+        bmiOverweight: "Overweight",
+        bmiObese1: "Obesity Class I",
+        bmiObese2: "Obesity Class II",
+        bmiObese3: "Obesity Class III",
+        dietTitle: "Diet Log",
+        dietSub: "Track your daily meals and calories",
+        dietTotalToday: "Total Today",
+        dietFoodPlaceholder: "Food (e.g., Grilled chicken, rice...)",
+        btnAddDiet: "Add",
+        emptyDietList: "No meals logged yet.",
+        meals: { breakfast: "Breakfast", lunch: "Lunch", snack: "Snack", dinner: "Dinner" },
         monthsShort: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
         categories: { 1: "Rent", 2: "Gas", 3: "Electricity", 4: "Mobile Internet", 5: "Home Internet", 6: "Water", 7: "Healthcare", 8: "Food / Groceries", 9: "Gym", 10: "School / Education", 11: "Income / Salary", 12: "Hobby / Leisure", 13: "Others" },
         methods: { 1: "Credit Card", 2: "Cash", 3: "Bank Transfer" }
@@ -370,6 +407,7 @@ const i18n = {
         btnCheckout: "完了して支出に登録",
         modeStandard: "標準リスト",
         modeRooms: "部屋別表示 (拡張)",
+        modeHealth: "BMI・食事記録",
         filterChecked: "チェック済のみ表示",
         filterAllItems: "すべて表示",
         btnAddItem: "追加",
@@ -379,8 +417,27 @@ const i18n = {
         emptyRoomItems: "この部屋には商品がまだありません。",
         shopNamePlaceholder: "商品名 (例: お米、牛乳...)",
         shopPricePlaceholder: "価格 (任意)",
-        newRoomPlaceholder: "例: キッチン、リビング、ベランダ...",
+        newRoomPlaceholder: "例: キッチン、ベランダ、書斎、ガレージ...",
         quickAddPlaceholder: "+ この部屋に商品を追加...",
+        bmiTitle: "BMI計算機",
+        bmiSub: "BMI（体格指数）を計算して管理します",
+        bmiWeight: "体重 (kg)",
+        bmiHeight: "身長 (cm)",
+        btnCalcBmi: "BMIを計算",
+        bmiResultLbl: "あなたのBMI",
+        bmiUnderweight: "低体重",
+        bmiNormal: "普通体重",
+        bmiOverweight: "肥満 (1度)",
+        bmiObese1: "肥満 (2度)",
+        bmiObese2: "肥満 (3度)",
+        bmiObese3: "肥満 (4度)",
+        dietTitle: "食事・カロリー記録",
+        dietSub: "毎日の食事と摂取カロリーを記録できます",
+        dietTotalToday: "今日の合計",
+        dietFoodPlaceholder: "食品名 (例: 鶏胸肉、ご飯...)",
+        btnAddDiet: "追加",
+        emptyDietList: "食事記録はまだありません。",
+        meals: { breakfast: "朝食", lunch: "昼食", snack: "間食", dinner: "夕食" },
         monthsShort: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
         categories: { 1: "家賃", 2: "ガス代", 3: "電気代", 4: "携帯通信費", 5: "固定回線", 6: "水道代", 7: "医療・健康", 8: "食費", 9: "ジム・フィットネス", 10: "教育・学費", 11: "給与・収入", 12: "趣味・娯楽", 13: "その他" },
         methods: { 1: "クレジットカード", 2: "現金", 3: "銀行振込" }
@@ -395,9 +452,6 @@ const i18n = {
         summarySub: "Seleccione un mes para filtrar las métricas y el gráfico",
         filterMonth: "Mes:",
         allMonths: "Todos los Meses",
-        shopNamePlaceholder: "Nombre del producto (ej: Arroz, Leche...)",
-        shopPricePlaceholder: "Precio (opcional)",
-        newRoomPlaceholder: "Ej: Cocina, Balcón, Oficina, Garaje...",
         cardBalance: "Saldo Total",
         cardIncome: "Total Ingresos",
         cardExpense: "Total Gastos",
@@ -419,9 +473,6 @@ const i18n = {
         formDesc: "Descripción",
         formAmount: "Monto",
         formDate: "Fecha",
-        shopNamePlaceholder: "Nombre del producto (ej: Arroz, Leche...)",
-        shopPricePlaceholder: "Precio (opcional)",
-        newRoomPlaceholder: "Ej: Cocina, Balcón, Oficina, Garaje...",
         formCat: "Categoría",
         formMethod: "Método",
         formStatus: "Estado del Pago",
@@ -495,6 +546,7 @@ const i18n = {
         btnCheckout: "Finalizar y Registrar Gasto",
         modeStandard: "Lista Estándar",
         modeRooms: "Por Habitaciones (Extra)",
+        modeHealth: "IMC y Dieta",
         filterChecked: "Mostrar solo marcados",
         filterAllItems: "Mostrar todos los ítems",
         btnAddItem: "Agregar",
@@ -502,7 +554,24 @@ const i18n = {
         btnCreateRoom: "Crear Habitación",
         emptyShopList: "Aún no hay productos registrados.",
         emptyRoomItems: "No hay productos en esta habitación.",
+        shopNamePlaceholder: "Nombre del producto (ej: Arroz, Leche...)",
+        shopPricePlaceholder: "Precio (opcional)",
+        newRoomPlaceholder: "Ej: Cocina, Balcón, Oficina, Garaje...",
         quickAddPlaceholder: "+ Producto en habitación...",
+        bmiTitle: "Calculadora de IMC",
+        bmiSub: "Calcula tu Índice de Masa Corporal y sigue tu progreso",
+        bmiWeight: "Peso (kg)",
+        bmiHeight: "Altura (cm)",
+        btnCalcBmi: "Calcular IMC",
+        bmiResultLbl: "Tu IMC",
+        
+        dietTitle: "Registro de Dieta",
+        dietSub: "Registra tus comidas y calorías diarias",
+        dietTotalToday: "Total Hoy",
+        dietFoodPlaceholder: "Alimento (ej: Pollo a la plancha, arroz...)",
+        btnAddDiet: "Agregar",
+        emptyDietList: "Aún no hay comidas registradas.",
+        meals: { breakfast: "Desayuno", lunch: "Almuerzo", snack: "Merienda", dinner: "Cena" },
         monthsShort: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
         categories: { 1: "Alquiler", 2: "Gas", 3: "Electricidad", 4: "Internet Móvil", 5: "Internet Hogar", 6: "Agua", 7: "Salud", 8: "Alimentación", 9: "Gimnasio", 10: "Escuela / Educación", 11: "Ingreso / Salario", 12: "Hobby / Ocio", 13: "Otros" },
         methods: { 1: "Tarjeta de Crédito", 2: "Efectivo", 3: "Transferencia Bancaria" }
@@ -555,7 +624,7 @@ const initialTransactions = [
 ];
 
 // =========================================================================
-// 3. DADOS DE CÔMODOS & LISTA DE COMPRAS INTERLIGADOS
+// 3. DADOS DE CÔMODOS, COMPRAS, IMC & DIETA
 // =========================================================================
 const initialRooms = [
     { id: 'room_kitchen', name: 'Cozinha', icon: '🍳' },
@@ -576,6 +645,8 @@ let methods = JSON.parse(localStorage.getItem('finc_methods')) || initialMethods
 let transactions = JSON.parse(localStorage.getItem('finc_transactions')) || initialTransactions;
 let houseRooms = JSON.parse(localStorage.getItem('finc_house_rooms')) || initialRooms;
 let shoppingItems = JSON.parse(localStorage.getItem('finc_shopping_items')) || initialShoppingItems;
+let bmiData = JSON.parse(localStorage.getItem('finc_bmi_data')) || null;
+let dietEntries = JSON.parse(localStorage.getItem('finc_diet_entries')) || [];
 
 let shoppingViewMode = localStorage.getItem('finc_shop_view_mode') || 'standard';
 let shopOnlyChecked = false;
@@ -649,6 +720,8 @@ function startFirestoreSync(uid) {
             if (data.activeCurrencies) activeCurrencies = data.activeCurrencies;
             if (data.houseRooms) houseRooms = data.houseRooms;
             if (data.shoppingItems) shoppingItems = data.shoppingItems;
+            if (data.bmiData !== undefined) bmiData = data.bmiData;
+            if (data.dietEntries) dietEntries = data.dietEntries;
 
             saveAllToLocalStorage();
 
@@ -664,6 +737,7 @@ function startFirestoreSync(uid) {
             const activeTag = document.activeElement ? document.activeElement.tagName : '';
             if (activeTag !== 'INPUT') {
                 renderShoppingModule();
+                renderHealthModule();
             } else {
                 updateShoppingCartTotal();
             }
@@ -684,6 +758,8 @@ function pushStateToCloud() {
             activeCurrencies,
             houseRooms,
             shoppingItems,
+            bmiData,
+            dietEntries,
             updatedAt: new Date().toISOString()
         }, { merge: true }).catch(err => console.error("Erro ao sincronizar nuvem:", err));
     }
@@ -696,6 +772,8 @@ function saveAllToLocalStorage() {
     localStorage.setItem('finc_active_currency', currentCurrency);
     localStorage.setItem('finc_house_rooms', JSON.stringify(houseRooms));
     localStorage.setItem('finc_shopping_items', JSON.stringify(shoppingItems));
+    localStorage.setItem('finc_bmi_data', JSON.stringify(bmiData));
+    localStorage.setItem('finc_diet_entries', JSON.stringify(dietEntries));
 }
 
 // =========================================================================
@@ -783,6 +861,7 @@ window.addEventListener('DOMContentLoaded', () => {
     renderDashboard();
     renderTransactionsTable();
     setShoppingViewMode(shoppingViewMode);
+    renderHealthModule();
 });
 
 function formatCurrency(val, code = currentCurrency) {
@@ -796,7 +875,7 @@ function formatCurrency(val, code = currentCurrency) {
 }
 
 // =========================================================================
-// 6. COMPRAS PADRÃO + CÔMODOS DA CASA (TOTALMENTE INTERLIGADOS)
+// 6. COMPRAS PADRÃO + CÔMODOS + IMC & DIETA
 // =========================================================================
 function setShoppingViewMode(mode) {
     shoppingViewMode = mode;
@@ -804,25 +883,156 @@ function setShoppingViewMode(mode) {
 
     const stdView = document.getElementById('shopping-view-standard');
     const roomsView = document.getElementById('shopping-view-rooms');
+    const healthView = document.getElementById('shopping-view-health');
+
     const btnStd = document.getElementById('btn-shop-mode-standard');
     const btnRooms = document.getElementById('btn-shop-mode-rooms');
+    const btnHealth = document.getElementById('btn-shop-mode-health');
 
-    if (stdView && roomsView) {
-        stdView.classList.toggle('hidden', mode !== 'standard');
-        roomsView.classList.toggle('hidden', mode !== 'rooms');
+    if (stdView) stdView.classList.toggle('hidden', mode !== 'standard');
+    if (roomsView) roomsView.classList.toggle('hidden', mode !== 'rooms');
+    if (healthView) healthView.classList.toggle('hidden', mode !== 'health');
+
+    const activeCls = "px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all bg-white dark:bg-slate-800 text-indigo-600 dark:text-white shadow-sm";
+    const inactiveCls = "px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-600 dark:text-slate-300";
+
+    if (btnStd) btnStd.className = mode === 'standard' ? activeCls : inactiveCls;
+    if (btnRooms) btnRooms.className = mode === 'rooms' ? activeCls : inactiveCls;
+    if (btnHealth) btnHealth.className = mode === 'health' ? activeCls : inactiveCls;
+
+    if (mode === 'health') {
+        renderHealthModule();
+    } else {
+        renderShoppingModule();
+    }
+}
+
+// --- CALCULADORA DE IMC & REGISTRO DE DIETA ---
+function getBMIClassification(bmi) {
+    const t = i18n[currentLang] || i18n['pt-BR'];
+    if (bmi < 18.5) return { label: t.bmiUnderweight, cls: "bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-300" };
+    if (bmi < 25) return { label: t.bmiNormal, cls: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300" };
+    if (bmi < 30) return { label: t.bmiOverweight, cls: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300" };
+    if (bmi < 35) return { label: t.bmiObese1, cls: "bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-300" };
+    if (bmi < 40) return { label: t.bmiObese2, cls: "bg-rose-100 text-rose-800 dark:bg-rose-900/40 dark:text-rose-300" };
+    return { label: t.bmiObese3, cls: "bg-red-200 text-red-900 dark:bg-red-900/50 dark:text-red-200" };
+}
+
+function calculateAndSaveBMI(e) {
+    e.preventDefault();
+    const weight = parseFloat(document.getElementById('bmi-weight')?.value);
+    const heightCm = parseFloat(document.getElementById('bmi-height')?.value);
+    if (!weight || !heightCm || heightCm <= 0) return;
+
+    const heightM = heightCm / 100;
+    const bmi = weight / (heightM * heightM);
+
+    bmiData = {
+        weight,
+        heightCm,
+        bmi: Number(bmi.toFixed(1)),
+        updatedAt: new Date().toISOString().split('T')[0]
+    };
+
+    pushStateToCloud();
+    renderBMIResult();
+}
+
+function renderBMIResult() {
+    const card = document.getElementById('bmi-result-card');
+    if (!card || !bmiData) return;
+
+    card.classList.remove('hidden');
+    const weightEl = document.getElementById('bmi-weight');
+    const heightEl = document.getElementById('bmi-height');
+    if (weightEl && !weightEl.value) weightEl.value = bmiData.weight;
+    if (heightEl && !heightEl.value) heightEl.value = bmiData.heightCm;
+
+    const valEl = document.getElementById('bmi-value-display');
+    const badgeEl = document.getElementById('bmi-status-badge');
+    const dateEl = document.getElementById('bmi-date-display');
+
+    const info = getBMIClassification(bmiData.bmi);
+    if (valEl) valEl.innerText = bmiData.bmi.toFixed(1);
+    if (badgeEl) {
+        badgeEl.innerText = info.label;
+        badgeEl.className = `px-2.5 py-0.5 rounded-full text-xs font-bold ${info.cls}`;
+    }
+    if (dateEl) dateEl.innerText = `${bmiData.weight} kg • ${bmiData.heightCm} cm (${bmiData.updatedAt})`;
+}
+
+function addDietEntry(e) {
+    e.preventDefault();
+    const mealEl = document.getElementById('diet-meal');
+    const foodEl = document.getElementById('diet-food');
+    const calEl = document.getElementById('diet-calories');
+
+    const meal = mealEl?.value || 'lunch';
+    const food = foodEl?.value.trim();
+    const calories = parseInt(calEl?.value, 10) || 0;
+    if (!food) return;
+
+    dietEntries.unshift({
+        id: Date.now(),
+        meal,
+        food,
+        calories,
+        date: new Date().toISOString().split('T')[0]
+    });
+
+    if (foodEl) foodEl.value = '';
+    if (calEl) calEl.value = '';
+
+    pushStateToCloud();
+    renderDietList();
+}
+
+function deleteDietEntry(id) {
+    dietEntries = dietEntries.filter(item => item.id !== id);
+    pushStateToCloud();
+    renderDietList();
+}
+
+function renderDietList() {
+    const container = document.getElementById('diet-list-container');
+    const totalEl = document.getElementById('diet-total-calories');
+    const t = i18n[currentLang] || i18n['pt-BR'];
+    const todayStr = new Date().toISOString().split('T')[0];
+
+    const todayTotal = dietEntries
+        .filter(item => item.date === todayStr)
+        .reduce((sum, item) => sum + Number(item.calories || 0), 0);
+
+    if (totalEl) totalEl.innerText = `${todayTotal} kcal`;
+    if (!container) return;
+
+    if (dietEntries.length === 0) {
+        container.innerHTML = `<p class="p-6 text-center text-xs text-slate-400 italic">${t.emptyDietList}</p>`;
+        return;
     }
 
-    if (btnStd && btnRooms) {
-        if (mode === 'standard') {
-            btnStd.className = "px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all bg-white dark:bg-slate-800 text-indigo-600 dark:text-white shadow-sm";
-            btnRooms.className = "px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-600 dark:text-slate-300";
-        } else {
-            btnRooms.className = "px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all bg-white dark:bg-slate-800 text-indigo-600 dark:text-white shadow-sm";
-            btnStd.className = "px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all text-slate-600 dark:text-slate-300";
-        }
-    }
+    container.innerHTML = dietEntries.map(item => {
+        const mealLabel = (t.meals && t.meals[item.meal]) ? t.meals[item.meal] : item.meal;
+        return `
+            <div class="flex items-center justify-between gap-3 py-3 px-2 hover:bg-slate-50 dark:hover:bg-slate-700/30 transition-colors">
+                <div class="min-w-0">
+                    <p class="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">${item.food}</p>
+                    <p class="text-[10px] text-slate-400">${mealLabel} • ${item.date}</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300">${item.calories} kcal</span>
+                    <button onclick="deleteDietEntry(${item.id})" class="text-slate-400 hover:text-rose-500 p-1">
+                        <i class="fa-solid fa-trash text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        `;
+    }).join('');
+}
 
-    renderShoppingModule();
+function renderHealthModule() {
+    renderBMIResult();
+    renderDietList();
 }
 
 function toggleOnlyCheckedFilter() {
@@ -1239,6 +1449,7 @@ function selectLanguage(lang) {
     renderDashboard();
     renderTransactionsTable();
     renderShoppingModule();
+    renderHealthModule();
 }
 
 function updateLanguage() {
@@ -1311,15 +1522,41 @@ function updateLanguage() {
         'lbl-btn-checkout': t.btnCheckout,
         'lbl-mode-standard': t.modeStandard,
         'lbl-mode-rooms': t.modeRooms,
+        'lbl-mode-health': t.modeHealth,
         'lbl-btn-add-item': t.btnAddItem,
         'lbl-create-room-title': t.createRoomTitle,
-        'lbl-btn-create-room': t.btnCreateRoom
+        'lbl-btn-create-room': t.btnCreateRoom,
+        'lbl-bmi-sub': t.bmiSub,
+        'lbl-bmi-weight': t.bmiWeight,
+        'lbl-bmi-height': t.bmiHeight,
+        'btn-calc-bmi': t.btnCalcBmi,
+        'lbl-bmi-result': t.bmiResultLbl,
+        'lbl-diet-sub': t.dietSub,
+        'lbl-diet-total-today': t.dietTotalToday,
+        'btn-add-diet': t.btnAddDiet
     };
 
     Object.keys(elementsMap).forEach(id => {
         const el = document.getElementById(id);
         if (el) el.innerText = elementsMap[id];
     });
+
+    const bmiTitleSpan = document.querySelector('#lbl-bmi-title span');
+    if (bmiTitleSpan) bmiTitleSpan.innerText = t.bmiTitle;
+
+    const dietTitleSpan = document.querySelector('#lbl-diet-title span');
+    if (dietTitleSpan) dietTitleSpan.innerText = t.dietTitle;
+
+    const dietFoodEl = document.getElementById('diet-food');
+    if (dietFoodEl && t.dietFoodPlaceholder) dietFoodEl.placeholder = t.dietFoodPlaceholder;
+
+    const dietMealSelect = document.getElementById('diet-meal');
+    if (dietMealSelect && t.meals) {
+        Array.from(dietMealSelect.options).forEach(opt => {
+            if (t.meals[opt.value]) opt.text = t.meals[opt.value];
+        });
+    }
+
     const txStatusSelect = document.getElementById('tx-status');
     if (txStatusSelect) {
         txStatusSelect.options[0].text = t.optStatusPaid;
@@ -1338,8 +1575,27 @@ function updateLanguage() {
     renderModalTargetsList();
     updateTargetAssignDropdown();
     updateSaveIndicator();
+    updateAuthUI(currentLang);
 
-    
+    const shopTitleSpan = document.querySelector('#lbl-shop-title span');
+    if (shopTitleSpan) shopTitleSpan.innerText = t.shopTitle;
+
+    const shopSubEl = document.getElementById('lbl-shop-sub');
+    if (shopSubEl) shopSubEl.innerText = t.shopSub;
+
+    const filterCheckedLbl = document.getElementById('lbl-filter-checked');
+    if (filterCheckedLbl) {
+        filterCheckedLbl.innerText = shopOnlyChecked ? t.filterAllItems : t.filterChecked;
+    }
+
+    const shopStdName = document.getElementById('shop-std-name');
+    if (shopStdName && t.shopNamePlaceholder) shopStdName.placeholder = t.shopNamePlaceholder;
+
+    const shopStdPrice = document.getElementById('shop-std-price');
+    if (shopStdPrice && t.shopPricePlaceholder) shopStdPrice.placeholder = t.shopPricePlaceholder;
+
+    const newRoomName = document.getElementById('new-room-name');
+    if (newRoomName && t.newRoomPlaceholder) newRoomName.placeholder = t.newRoomPlaceholder;
 }
 
 function populateMonthFilterOptions(selectedMonthValue = null, isInitialLoad = false) {
@@ -1585,7 +1841,6 @@ function renderAnnualChart() {
     let expensesData = [];
 
     if (selectedYear === 'ALL') {
-        // Modo "Todos os Anos": compara o total consolidado de cada ano lado a lado
         const currentYear = String(new Date().getFullYear());
         const yearsSet = new Set([currentYear]);
 
@@ -1618,7 +1873,6 @@ function renderAnnualChart() {
         incomeData = sortedYears.map(y => yearlyIncomeMap[y]);
         expensesData = sortedYears.map(y => yearlyExpensesMap[y]);
     } else {
-        // Modo "Ano Específico": mostra os 12 meses (Jan a Dez) apenas daquele ano
         labels = t.monthsShort || ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
         incomeData = new Array(12).fill(0);
         expensesData = new Array(12).fill(0);
@@ -2004,7 +2258,7 @@ function switchTab(tabName) {
         if (annualChart) annualChart.resize();
     }
     if (tabName === 'shopping') {
-        renderShoppingModule();
+        setShoppingViewMode(shoppingViewMode);
     }
 }
 
@@ -2091,13 +2345,15 @@ function sendByEmail() {
     const income = document.getElementById('card-income')?.innerText || '0';
     const expense = document.getElementById('card-expense')?.innerText || '0';
     const subject = encodeURIComponent(`Resumo Financeiro (${currentCurrency})`);
-    const body = encodeURIComponent(`Saldo Total: ${balance}\nTotal Receitas: ${income}\nTotal Despesas: ${expense}`);
+    const body = encodeURIComponent(`Saldo Total: ${balance}
+Total Receitas: ${income}
+Total Despesas: ${expense}`);
     window.location.href = `mailto:?subject=${subject}&body=${body}`;
 }
 
 function exportBackup() {
     const backupData = {
-        version: "3.2",
+        version: "3.3",
         exportDate: new Date().toISOString(),
         categories,
         methods,
@@ -2106,7 +2362,9 @@ function exportBackup() {
         activeCurrencies,
         currentCurrency,
         houseRooms,
-        shoppingItems
+        shoppingItems,
+        bmiData,
+        dietEntries
     };
     const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(backupData, null, 2));
     const a = document.createElement('a');
@@ -2131,6 +2389,8 @@ function importBackup(event) {
                 if (data.activeCurrencies) activeCurrencies = data.activeCurrencies;
                 if (data.houseRooms) houseRooms = data.houseRooms;
                 if (data.shoppingItems) shoppingItems = data.shoppingItems;
+                if (data.bmiData !== undefined) bmiData = data.bmiData;
+                if (data.dietEntries) dietEntries = data.dietEntries;
                 pushStateToCloud();
                 location.reload();
             }
@@ -2139,4 +2399,78 @@ function importBackup(event) {
         }
     };
     reader.readAsText(file);
+}
+function calculateProteinAndWater(weight, goal) {
+    // Proteína por kg conforme objetivo
+    let minPerKg = 1.6, maxPerKg = 2.2, recPerKg = 1.8;
+    if (goal === 'maintain') {
+        minPerKg = 1.4; maxPerKg = 1.8; recPerKg = 1.6;
+    } else if (goal === 'lose') {
+        minPerKg = 1.8; maxPerKg = 2.4; recPerKg = 2.0; // mais proteína ajuda a segurar massa magra no déficit
+    }
+
+    return {
+        minG: Math.round(weight * minPerKg),
+        recG: Math.round(weight * recPerKg),
+        maxG: Math.round(weight * maxPerKg),
+        waterL: (weight * 0.035).toFixed(1)
+    };
+}
+
+function calculateAndSaveBMI(e) {
+    e.preventDefault();
+    const weight = parseFloat(document.getElementById('bmi-weight')?.value);
+    const heightCm = parseFloat(document.getElementById('bmi-height')?.value);
+    const goal = document.getElementById('bmi-goal')?.value || 'muscle';
+    if (!weight || !heightCm || heightCm <= 0) return;
+
+    const heightM = heightCm / 100;
+    const bmi = weight / (heightM * heightM);
+
+    bmiData = {
+        weight,
+        heightCm,
+        goal,
+        bmi: Number(bmi.toFixed(1)),
+        updatedAt: new Date().toISOString().split('T')[0]
+    };
+
+    pushStateToCloud();
+    renderBMIResult();
+}
+
+function renderBMIResult() {
+    const card = document.getElementById('bmi-result-card');
+    if (!card || !bmiData) return;
+
+    card.classList.remove('hidden');
+    const weightEl = document.getElementById('bmi-weight');
+    const heightEl = document.getElementById('bmi-height');
+    const goalEl = document.getElementById('bmi-goal');
+
+    if (weightEl && !weightEl.value) weightEl.value = bmiData.weight;
+    if (heightEl && !heightEl.value) heightEl.value = bmiData.heightCm;
+    if (goalEl && bmiData.goal) goalEl.value = bmiData.goal;
+
+    const valEl = document.getElementById('bmi-value-display');
+    const badgeEl = document.getElementById('bmi-status-badge');
+    const dateEl = document.getElementById('bmi-date-display');
+
+    const info = getBMIClassification(bmiData.bmi);
+    if (valEl) valEl.innerText = bmiData.bmi.toFixed(1);
+    if (badgeEl) {
+        badgeEl.innerText = info.label;
+        badgeEl.className = `px-2.5 py-0.5 rounded-full text-xs font-bold ${info.cls}`;
+    }
+    if (dateEl) dateEl.innerText = `${bmiData.weight} kg • ${bmiData.heightCm} cm (${bmiData.updatedAt})`;
+
+    // Atualiza Meta de Proteína e Água
+    const targets = calculateProteinAndWater(bmiData.weight, bmiData.goal || 'muscle');
+    const protEl = document.getElementById('protein-target-display');
+    const protSubEl = document.getElementById('protein-target-sub');
+    const waterEl = document.getElementById('water-target-display');
+
+    if (protEl) protEl.innerText = `${targets.recG}g / dia`;
+    if (protSubEl) protSubEl.innerText = `Faixa ideal: ${targets.minG}g a ${targets.maxG}g`;
+    if (waterEl) waterEl.innerText = `${targets.waterL} L / dia`;
 }

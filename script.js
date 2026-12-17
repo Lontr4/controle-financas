@@ -29,10 +29,6 @@ try {
 // =========================================================================
 // 2. DICIONÁRIO MULTILÍNGUE (PT-BR, EN, JA, ES)
 // =========================================================================
-
-// =========================================================================
-// 2. DICIONÁRIO MULTILÍNGUE (PT-BR, EN, JA, ES)
-// =========================================================================
 const i18n = {
     'pt-BR': {
         appTitle: "Controle de Finanças",
@@ -124,8 +120,8 @@ const i18n = {
         allMethods: "Todos os Métodos",
         typeExpense: "Despesa",
         typeIncome: "Receita",
-        annualChartTitle: "Comparativo Anual de Gastos",
-        annualChartSub: "Evolução mensal de despesas e receitas ao longo do ano",
+        annualChartTitle: "Comparativo Anual",
+        annualChartSub: "Escolha um ano para ver os meses ou selecione Todos os Anos",
         filterYear: "Ano:",
         allYears: "Todos os Anos",
         chartExpensesLabel: "Despesas",
@@ -137,6 +133,8 @@ const i18n = {
         modeStandard: "Lista Padrão",
         modeRooms: "Por Cômodos (Extra)",
         filterChecked: "Mostrar só marcados",
+        optStatusPaid: "✅ Pago / Concluído",
+        optStatusPending: "⏳ Pendente",
         filterAllItems: "Mostrar todos os itens",
         btnAddItem: "Adicionar",
         createRoomTitle: "Criar Novo Cômodo:",
@@ -144,6 +142,7 @@ const i18n = {
         emptyShopList: "Nenhum produto cadastrado ainda.",
         emptyRoomItems: "Nenhum produto neste cômodo.",
         quickAddPlaceholder: "+ Produto neste cômodo...",
+        monthsShort: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'],
         categories: { 1: "Aluguel", 2: "Gás", 3: "Energia", 4: "Internet Celular", 5: "Internet Casa", 6: "Água", 7: "Saúde", 8: "Alimentação", 9: "Academia", 10: "Escola", 11: "Entrada / Salário", 12: "Hobby / Lazer", 13: "Outros" },
         methods: { 1: "Cartão de Crédito", 2: "Dinheiro", 3: "Transferência Bancária" }
     },
@@ -159,6 +158,9 @@ const i18n = {
         allMonths: "All Months",
         cardBalance: "Total Balance",
         cardIncome: "Total Income",
+        shopNamePlaceholder: "Product name (e.g., Rice, Milk...)",
+        shopPricePlaceholder: "Price (optional)",
+        newRoomPlaceholder: "E.g., Kitchen, Balcony, Office, Garage...",
         cardExpense: "Total Expenses",
         subIncome: "Inflow for period",
         subExpense: "Outflow for period",
@@ -182,12 +184,15 @@ const i18n = {
         formMethod: "Method",
         formStatus: "Payment Status",
         formNotes: "Notes / Link",
+        loginBtn: "Sign in",
         formCurrency: "Transaction Currency",
         formRecurring: "Repeat monthly (Fixed Expense/Income)",
         walletTitle: "Wallet:",
         btnAddCurrency: "Currency",
         statusPaid: "Paid",
         statusPending: "Pending",
+        optStatusPaid: "✅ Paid / Completed",
+        optStatusPending: "⏳ Pending",
         btnCancel: "Cancel",
         btnSave: "Save",
         modalTitle: "Add Transaction",
@@ -237,8 +242,8 @@ const i18n = {
         allMethods: "All Payment Methods",
         typeExpense: "Expense",
         typeIncome: "Income",
-        annualChartTitle: "Annual Expense Comparison",
-        annualChartSub: "Monthly evolution of expenses and income throughout the year",
+        annualChartTitle: "Annual Comparison",
+        annualChartSub: "Choose a year to view months or select All Years",
         filterYear: "Year:",
         allYears: "All Years",
         chartExpensesLabel: "Expenses",
@@ -257,6 +262,7 @@ const i18n = {
         emptyShopList: "No products added yet.",
         emptyRoomItems: "No products in this room.",
         quickAddPlaceholder: "+ Add item to room...",
+        monthsShort: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
         categories: { 1: "Rent", 2: "Gas", 3: "Electricity", 4: "Mobile Internet", 5: "Home Internet", 6: "Water", 7: "Healthcare", 8: "Food / Groceries", 9: "Gym", 10: "School / Education", 11: "Income / Salary", 12: "Hobby / Leisure", 13: "Others" },
         methods: { 1: "Credit Card", 2: "Cash", 3: "Bank Transfer" }
     },
@@ -301,6 +307,8 @@ const i18n = {
         btnAddCurrency: "通貨追加",
         statusPaid: "支払済",
         statusPending: "保留中",
+        optStatusPaid: "✅ 支払済 / 完了",
+        optStatusPending: "⏳ 保留中",
         btnCancel: "キャンセル",
         btnSave: "保存する",
         modalTitle: "取引の登録",
@@ -350,8 +358,8 @@ const i18n = {
         allMethods: "すべての決済方法",
         typeExpense: "支出",
         typeIncome: "収入",
-        annualChartTitle: "年間支出比較（月別推移）",
-        annualChartSub: "1年間の月別支出と収入の推移",
+        annualChartTitle: "年間支出比較",
+        annualChartSub: "年を選択して月別推移を表示、または「すべての年」で比較",
         filterYear: "対象年:",
         allYears: "すべての年",
         chartExpensesLabel: "支出",
@@ -369,7 +377,11 @@ const i18n = {
         btnCreateRoom: "部屋を追加",
         emptyShopList: "商品がまだ登録されていません。",
         emptyRoomItems: "この部屋には商品がまだありません。",
+        shopNamePlaceholder: "商品名 (例: お米、牛乳...)",
+        shopPricePlaceholder: "価格 (任意)",
+        newRoomPlaceholder: "例: キッチン、リビング、ベランダ...",
         quickAddPlaceholder: "+ この部屋に商品を追加...",
+        monthsShort: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
         categories: { 1: "家賃", 2: "ガス代", 3: "電気代", 4: "携帯通信費", 5: "固定回線", 6: "水道代", 7: "医療・健康", 8: "食費", 9: "ジム・フィットネス", 10: "教育・学費", 11: "給与・収入", 12: "趣味・娯楽", 13: "その他" },
         methods: { 1: "クレジットカード", 2: "現金", 3: "銀行振込" }
     },
@@ -383,6 +395,9 @@ const i18n = {
         summarySub: "Seleccione un mes para filtrar las métricas y el gráfico",
         filterMonth: "Mes:",
         allMonths: "Todos los Meses",
+        shopNamePlaceholder: "Nombre del producto (ej: Arroz, Leche...)",
+        shopPricePlaceholder: "Precio (opcional)",
+        newRoomPlaceholder: "Ej: Cocina, Balcón, Oficina, Garaje...",
         cardBalance: "Saldo Total",
         cardIncome: "Total Ingresos",
         cardExpense: "Total Gastos",
@@ -404,6 +419,9 @@ const i18n = {
         formDesc: "Descripción",
         formAmount: "Monto",
         formDate: "Fecha",
+        shopNamePlaceholder: "Nombre del producto (ej: Arroz, Leche...)",
+        shopPricePlaceholder: "Precio (opcional)",
+        newRoomPlaceholder: "Ej: Cocina, Balcón, Oficina, Garaje...",
         formCat: "Categoría",
         formMethod: "Método",
         formStatus: "Estado del Pago",
@@ -414,6 +432,8 @@ const i18n = {
         btnAddCurrency: "Moneda",
         statusPaid: "Pagado",
         statusPending: "Pendiente",
+        optStatusPaid: "✅ Pagado / Completado",
+        optStatusPending: "⏳ Pendiente",
         btnCancel: "Cancelar",
         btnSave: "Guardar",
         modalTitle: "Agregar Transacción",
@@ -463,8 +483,8 @@ const i18n = {
         allMethods: "Todos los Métodos",
         typeExpense: "Gasto",
         typeIncome: "Ingreso",
-        annualChartTitle: "Comparativa Anual de Gastos",
-        annualChartSub: "Evolución mensual de gastos e ingresos durante el año",
+        annualChartTitle: "Comparativa Anual",
+        annualChartSub: "Elige un año para ver los meses o selecciona Todos los Años",
         filterYear: "Año:",
         allYears: "Todos los Años",
         chartExpensesLabel: "Gastos",
@@ -483,6 +503,7 @@ const i18n = {
         emptyShopList: "Aún no hay productos registrados.",
         emptyRoomItems: "No hay productos en esta habitación.",
         quickAddPlaceholder: "+ Producto en habitación...",
+        monthsShort: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
         categories: { 1: "Alquiler", 2: "Gas", 3: "Electricidad", 4: "Internet Móvil", 5: "Internet Hogar", 6: "Agua", 7: "Salud", 8: "Alimentación", 9: "Gimnasio", 10: "Escuela / Educación", 11: "Ingreso / Salario", 12: "Hobby / Ocio", 13: "Otros" },
         methods: { 1: "Tarjeta de Crédito", 2: "Efectivo", 3: "Transferencia Bancaria" }
     }
@@ -502,7 +523,7 @@ const langDetails = {
     es: { flag: 'https://flagcdn.com/w20/es.png', label: 'ES' }
 };
 
-let currentLang = localStorage.getItem('finc_lang') || 'ja';
+let currentLang = localStorage.getItem('finc_lang') || 'pt-BR';
 let currentCurrency = localStorage.getItem('finc_active_currency') || 'JPY';
 let activeCurrencies = JSON.parse(localStorage.getItem('finc_active_currencies')) || ['JPY', 'BRL'];
 
@@ -529,28 +550,25 @@ const initialMethods = [
 ];
 
 const initialTransactions = [
-    { id: 1, description: '給与（例）', amount: 285000, currency: 'JPY', date: '2026-11-01', categoryId: 11, paymentMethodId: 3, status: 'paid', isRecurring: true, notes: '毎月の固定収入（例）' },
-    { id: 2, description: '家賃（例）', amount: 68000, currency: 'JPY', date: '2026-11-03', categoryId: 1, paymentMethodId: 3, status: 'paid', isRecurring: true, notes: '毎月の家賃（例）' },
-    { id: 3, description: 'スーパーマーケット（例）', amount: 14800, currency: 'JPY', date: '2026-11-06', categoryId: 8, paymentMethodId: 1, status: 'paid', isRecurring: false, notes: '週間食料品の買い物（例）' },
-    { id: 4, description: '電気代（例）', amount: 7450, currency: 'JPY', date: '2026-11-10', categoryId: 3, paymentMethodId: 1, status: 'paid', isRecurring: true, notes: '電気料金の引き落とし（例）' },
-    { id: 5, description: 'ガス代（例）', amount: 4200, currency: 'JPY', date: '2026-11-12', categoryId: 2, paymentMethodId: 1, status: 'paid', isRecurring: true, notes: 'ガス料金の引き落とし（例）' },
-    { id: 6, description: '携帯通信費（例）', amount: 3980, currency: 'JPY', date: '2026-11-15', categoryId: 4, paymentMethodId: 1, status: 'paid', isRecurring: true, notes: 'スマートフォン通信費（例）' },
-    { id: 7, description: 'ジム・フィットネス（例）', amount: 7900, currency: 'JPY', date: '2026-11-18', categoryId: 9, paymentMethodId: 1, status: 'pending', isRecurring: true, notes: 'ジムの月会費（例）' },
-    { id: 8, description: '外食・カフェ（例）', amount: 5600, currency: 'JPY', date: '2026-11-22', categoryId: 12, paymentMethodId: 2, status: 'paid', isRecurring: false, notes: 'ランチ・カフェ利用（例）' }
+    { id: 1, description: 'Salário Exemplo', amount: 280000, currency: 'JPY', date: '2026-11-01', categoryId: 11, paymentMethodId: 3, status: 'paid', isRecurring: true, notes: 'Receita fixa mensal' },
+    { id: 2, description: 'Supermercado Modelo', amount: 12500, currency: 'JPY', date: '2026-11-05', categoryId: 8, paymentMethodId: 1, status: 'paid', isRecurring: false, notes: 'Compras da semana' }
 ];
 
+// =========================================================================
+// 3. DADOS DE CÔMODOS & LISTA DE COMPRAS INTERLIGADOS
+// =========================================================================
 const initialRooms = [
-    { id: 'room_kitchen', name: 'キッチン', icon: '🍳' },
-    { id: 'room_laundry', name: 'ランドリー', icon: '🧼' },
-    { id: 'room_bathroom', name: 'バスルーム', icon: '🚿' },
-    { id: 'room_living', name: 'リビング・全般', icon: '🛋️' }
+    { id: 'room_kitchen', name: 'Cozinha', icon: '🍳' },
+    { id: 'room_laundry', name: 'Lavanderia', icon: '🧼' },
+    { id: 'room_bathroom', name: 'Banheiro', icon: '🚿' },
+    { id: 'room_living', name: 'Sala / Geral', icon: '🛋️' }
 ];
 
 const initialShoppingItems = [
-    { id: 101, name: 'お米 5kg', roomId: 'room_kitchen', qty: 1, price: 0, planned: false, inCart: false },
-    { id: 102, name: '卵 (10個パック)', roomId: 'room_kitchen', qty: 1, price: 0, planned: false, inCart: false },
-    { id: 103, name: '食器用洗剤', roomId: 'room_laundry', qty: 1, price: 0, planned: false, inCart: false },
-    { id: 104, name: 'トイレットペーパー', roomId: 'room_bathroom', qty: 1, price: 0, planned: false, inCart: false }
+    { id: 101, name: 'Arroz 5kg', roomId: 'room_kitchen', price: 0, checked: false },
+    { id: 102, name: 'Ovos (10 un)', roomId: 'room_kitchen', price: 0, checked: false },
+    { id: 103, name: 'Detergente', roomId: 'room_laundry', price: 0, checked: false },
+    { id: 104, name: 'Papel Higiênico', roomId: 'room_bathroom', price: 0, checked: false }
 ];
 
 let categories = JSON.parse(localStorage.getItem('finc_categories')) || initialCategories;
@@ -596,17 +614,27 @@ function handleGoogleAuth() {
     }
 }
 
-function updateAuthUI() {
+function updateAuthUI(forceLang) {
     const avatar = document.getElementById('google-user-avatar');
     const lbl = document.getElementById('lbl-google-auth');
     if (!avatar || !lbl) return;
 
+    const lang = forceLang || currentLang || 'pt-BR';
+
+    const authTexts = {
+        'pt-BR': { login: "Entrar", account: "Conta" },
+        en: { login: "Sign in", account: "Account" },
+        ja: { login: "ログイン", account: "アカウント" },
+        es: { login: "Acceder", account: "Cuenta" }
+    };
+    const t = authTexts[lang] || authTexts['pt-BR'];
+
     if (currentUser) {
         avatar.src = currentUser.photoURL || "https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg";
-        lbl.innerText = (currentUser.displayName || "Conta").split(' ')[0];
+        lbl.innerText = (currentUser.displayName || t.account).split(' ')[0];
     } else {
         avatar.src = "https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg";
-        lbl.innerText = "Entrar";
+        lbl.innerText = t.login;
     }
     updateSaveIndicator();
 }
@@ -623,12 +651,16 @@ function startFirestoreSync(uid) {
             if (data.shoppingItems) shoppingItems = data.shoppingItems;
 
             saveAllToLocalStorage();
-            populateMonthFilterOptions();
+
+            const prevMonth = document.getElementById('dash-month-filter')?.value || null;
+            const prevYear = document.getElementById('annual-year-filter')?.value || null;
+
+            populateMonthFilterOptions(prevMonth);
+            populateYearFilterOptions(prevYear);
             renderWalletCards();
             renderDashboard();
             renderTransactionsTable();
 
-            // Só atualiza visualmente a lista de compras se o usuário não estiver digitando em um campo agora
             const activeTag = document.activeElement ? document.activeElement.tagName : '';
             if (activeTag !== 'INPUT') {
                 renderShoppingModule();
@@ -745,7 +777,8 @@ window.addEventListener('DOMContentLoaded', () => {
     if (txCurrSelect) txCurrSelect.value = currentCurrency;
 
     updateLanguage();
-    populateMonthFilterOptions();
+    populateMonthFilterOptions(null, true);
+    populateYearFilterOptions(null, true);
     renderWalletCards();
     renderDashboard();
     renderTransactionsTable();
@@ -763,23 +796,8 @@ function formatCurrency(val, code = currentCurrency) {
 }
 
 // =========================================================================
-// 6. COMPRAS PADRÃO + CÔMODOS DA CASA (CHECKLIST -> CARRINHO + QUANTIDADE)
+// 6. COMPRAS PADRÃO + CÔMODOS DA CASA (TOTALMENTE INTERLIGADOS)
 // =========================================================================
-function normalizeShoppingItem(item) {
-    if (typeof item.inCart === 'undefined') {
-        item.inCart = Boolean(item.checked);
-    }
-    if (typeof item.planned === 'undefined') {
-        item.planned = Boolean(item.checked);
-    }
-    if (!item.qty || item.qty < 1) {
-        item.qty = 1;
-    }
-    return item;
-}
-
-shoppingItems = shoppingItems.map(normalizeShoppingItem);
-
 function setShoppingViewMode(mode) {
     shoppingViewMode = mode;
     localStorage.setItem('finc_shop_view_mode', mode);
@@ -883,12 +901,10 @@ function addStandardShoppingItem(e) {
     e.preventDefault();
     const nameEl = document.getElementById('shop-std-name');
     const roomEl = document.getElementById('shop-std-room');
-    const qtyEl = document.getElementById('shop-std-qty');
     const priceEl = document.getElementById('shop-std-price');
 
     const name = nameEl.value.trim();
     const roomId = roomEl.value || (houseRooms[0] && houseRooms[0].id);
-    const qty = Math.max(1, parseInt(qtyEl?.value, 10) || 1);
     const price = parseFloat(priceEl.value) || 0;
 
     if (!name) return;
@@ -897,14 +913,11 @@ function addStandardShoppingItem(e) {
         id: Date.now(),
         name,
         roomId,
-        qty,
         price,
-        planned: true,
-        inCart: price > 0
+        checked: price > 0
     });
 
     nameEl.value = '';
-    if (qtyEl) qtyEl.value = '1';
     priceEl.value = '';
     pushStateToCloud();
     renderShoppingModule();
@@ -913,51 +926,27 @@ function addStandardShoppingItem(e) {
 function addItemToRoom(e, roomId) {
     e.preventDefault();
     const input = document.getElementById(`quick-input-${roomId}`);
-    const qtyInput = document.getElementById(`quick-qty-${roomId}`);
     if (!input) return;
-
     const name = input.value.trim();
-    const qty = Math.max(1, parseInt(qtyInput?.value, 10) || 1);
     if (!name) return;
 
     shoppingItems.push({
         id: Date.now(),
         name,
         roomId,
-        qty,
         price: 0,
-        planned: true,
-        inCart: false
+        checked: false
     });
 
     input.value = '';
-    if (qtyInput) qtyInput.value = '1';
     pushStateToCloud();
     renderShoppingModule();
 }
 
-function cycleShoppingItemState(id) {
+function toggleShoppingItem(id) {
     const item = shoppingItems.find(i => i.id === id);
     if (!item) return;
-
-    if (!item.planned && !item.inCart) {
-        item.planned = true;
-    } else if (item.planned && !item.inCart) {
-        item.inCart = true;
-    } else {
-        item.planned = false;
-        item.inCart = false;
-    }
-
-    pushStateToCloud();
-    renderShoppingModule();
-}
-
-function changeShoppingItemQty(id, delta) {
-    const item = shoppingItems.find(i => i.id === id);
-    if (!item) return;
-    const currentQty = Math.max(1, Number(item.qty) || 1);
-    item.qty = Math.max(1, currentQty + delta);
+    item.checked = !item.checked;
     pushStateToCloud();
     renderShoppingModule();
 }
@@ -969,10 +958,7 @@ function updateShoppingItemPrice(id, val) {
     if (!item) return;
 
     item.price = parseFloat(val) || 0;
-    if (item.price > 0) {
-        item.planned = true;
-        item.inCart = true;
-    }
+    if (item.price > 0) item.checked = true;
 
     updateShoppingCartTotal();
     saveAllToLocalStorage();
@@ -994,28 +980,17 @@ function updateShoppingCartTotal() {
     if (!totalEl) return;
 
     const total = shoppingItems
-        .filter(i => i.inCart)
-        .reduce((sum, i) => sum + (Number(i.price || 0) * Math.max(1, Number(i.qty) || 1)), 0);
+        .filter(i => i.checked)
+        .reduce((sum, i) => sum + Number(i.price || 0), 0);
 
     totalEl.innerText = formatCurrency(total, currentCurrency);
 }
 
 function renderShoppingModule() {
-    shoppingItems = shoppingItems.map(normalizeShoppingItem);
     populateRoomSelectors();
     updateShoppingCartTotal();
     renderStandardShoppingList();
     renderRoomsGrid();
-}
-
-function getItemStateBadge(item) {
-    if (item.inCart) {
-        return `<span class="w-5 h-5 rounded-md bg-emerald-600 text-white flex items-center justify-center text-[11px] font-bold shadow-sm" title="No carrinho"><i class="fa-solid fa-cart-shopping text-[10px]"></i></span>`;
-    }
-    if (item.planned) {
-        return `<span class="w-5 h-5 rounded-md bg-amber-500 text-white flex items-center justify-center text-[11px] font-bold shadow-sm" title="Na lista para comprar"><i class="fa-solid fa-clipboard-check text-[10px]"></i></span>`;
-    }
-    return `<span class="w-5 h-5 rounded-md border-2 border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 flex items-center justify-center"></span>`;
 }
 
 function renderStandardShoppingList() {
@@ -1023,9 +998,7 @@ function renderStandardShoppingList() {
     if (!container) return;
 
     const t = i18n[currentLang] || i18n['pt-BR'];
-    const visibleItems = shopOnlyChecked
-        ? shoppingItems.filter(i => i.planned || i.inCart)
-        : shoppingItems;
+    const visibleItems = shopOnlyChecked ? shoppingItems.filter(i => i.checked) : shoppingItems;
 
     if (visibleItems.length === 0) {
         container.innerHTML = `<p class="p-6 text-center text-xs text-slate-400 italic">${t.emptyShopList}</p>`;
@@ -1034,35 +1007,22 @@ function renderStandardShoppingList() {
 
     container.innerHTML = visibleItems.map(item => {
         const room = houseRooms.find(r => r.id === item.roomId) || { icon: '🏠', name: 'Geral' };
-        const qty = Math.max(1, Number(item.qty) || 1);
-        const rowStyle = item.inCart
-            ? 'bg-emerald-50/60 dark:bg-emerald-900/20'
-            : item.planned
-                ? 'bg-amber-50/50 dark:bg-amber-900/15'
-                : 'hover:bg-slate-50 dark:hover:bg-slate-700/30';
-
         return `
-            <div class="flex items-center justify-between gap-2 p-3.5 transition-colors ${rowStyle}">
-                <div onclick="cycleShoppingItemState(${item.id})" class="flex items-center gap-3 flex-1 cursor-pointer min-w-0 select-none">
-                    ${getItemStateBadge(item)}
+            <div class="flex items-center justify-between gap-3 p-3.5 transition-colors ${item.checked ? 'bg-indigo-50/50 dark:bg-indigo-900/20' : 'hover:bg-slate-50 dark:hover:bg-slate-700/30'}">
+                <label class="flex items-center gap-3 flex-1 cursor-pointer min-w-0">
+                    <input type="checkbox" ${item.checked ? 'checked' : ''} onchange="toggleShoppingItem(${item.id})" class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500">
                     <div class="min-w-0">
-                        <p class="text-xs sm:text-sm font-semibold truncate ${item.inCart ? 'line-through text-emerald-700 dark:text-emerald-300' : item.planned ? 'text-amber-800 dark:text-amber-300' : 'text-slate-800 dark:text-slate-100'}">${item.name}</p>
+                        <p class="text-xs sm:text-sm font-semibold truncate ${item.checked ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-800 dark:text-slate-100'}">${item.name}</p>
                         <span class="inline-flex items-center gap-1 text-[10px] font-medium px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 mt-0.5">
                             ${room.icon} ${room.name}
                         </span>
                     </div>
-                </div>
+                </label>
 
-                <div class="flex items-center gap-1.5 sm:gap-2">
-                    <div class="inline-flex items-center bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg">
-                        <button type="button" onclick="changeShoppingItemQty(${item.id}, -1)" class="px-2 py-1 text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-indigo-600">−</button>
-                        <span class="px-1.5 text-xs font-extrabold text-slate-800 dark:text-slate-100 min-w-[20px] text-center">${qty}</span>
-                        <button type="button" onclick="changeShoppingItemQty(${item.id}, 1)" class="px-2 py-1 text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-indigo-600">+</button>
-                    </div>
-
+                <div class="flex items-center gap-2">
                     <input type="number" inputmode="decimal" step="0.01" min="0" value="${item.price || ''}" placeholder="0"
-                           oninput="updateShoppingItemPrice(${item.id}, this.value)"
-                           class="w-20 sm:w-24 px-2 py-1 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-600 rounded-lg text-xs text-right font-bold">
+       oninput="updateShoppingItemPrice(${item.id}, this.value)"
+       class="w-24 px-2.5 py-1 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-600 rounded-lg text-xs text-right font-bold">
                     <button onclick="deleteShoppingItem(${item.id})" class="text-slate-400 hover:text-rose-500 p-1">
                         <i class="fa-solid fa-trash text-xs"></i>
                     </button>
@@ -1079,53 +1039,36 @@ function renderRoomsGrid() {
     const t = i18n[currentLang] || i18n['pt-BR'];
 
     grid.innerHTML = houseRooms.map(room => {
-        const roomItems = shoppingItems.filter(i => i.roomId === room.id && (!shopOnlyChecked || i.planned || i.inCart));
-        const plannedCount = shoppingItems.filter(i => i.roomId === room.id && i.planned && !i.inCart).length;
-        const cartCount = shoppingItems.filter(i => i.roomId === room.id && i.inCart).length;
+        const roomItems = shoppingItems.filter(i => i.roomId === room.id && (!shopOnlyChecked || i.checked));
+        const checkedCount = shoppingItems.filter(i => i.roomId === room.id && i.checked).length;
 
         const itemsHtml = roomItems.length === 0
             ? `<p class="text-[11px] text-slate-400 italic py-3 text-center">${t.emptyRoomItems}</p>`
-            : roomItems.map(item => {
-                const qty = Math.max(1, Number(item.qty) || 1);
-                const cardStyle = item.inCart
-                    ? 'bg-emerald-50/80 dark:bg-emerald-900/30 border-emerald-300 dark:border-emerald-700'
-                    : item.planned
-                        ? 'bg-amber-50/80 dark:bg-amber-900/25 border-amber-300 dark:border-amber-700'
-                        : 'bg-slate-50 dark:bg-slate-900/50 border-slate-100 dark:border-slate-700';
-
-                return `
-                    <div class="flex items-center justify-between gap-1.5 py-1.5 px-2 rounded-xl border ${cardStyle}">
-                        <div onclick="cycleShoppingItemState(${item.id})" class="flex items-center gap-2 flex-1 cursor-pointer min-w-0 select-none">
-                            ${getItemStateBadge(item)}
-                            <span class="text-xs font-medium truncate ${item.inCart ? 'line-through font-bold text-emerald-700 dark:text-emerald-300' : item.planned ? 'font-bold text-amber-800 dark:text-amber-300' : 'text-slate-700 dark:text-slate-200'}">${item.name}</span>
-                        </div>
-                        <div class="flex items-center gap-1 flex-shrink-0">
-                            <div class="inline-flex items-center bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg">
-                                <button type="button" onclick="changeShoppingItemQty(${item.id}, -1)" class="px-1.5 py-0.5 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:text-indigo-600">−</button>
-                                <span class="px-1 text-[11px] font-extrabold text-slate-800 dark:text-slate-100 min-w-[16px] text-center">${qty}</span>
-                                <button type="button" onclick="changeShoppingItemQty(${item.id}, 1)" class="px-1.5 py-0.5 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:text-indigo-600">+</button>
-                            </div>
-
-                            <input type="number" inputmode="decimal" step="0.01" min="0" value="${item.price || ''}" placeholder="0"
-                                   oninput="updateShoppingItemPrice(${item.id}, this.value)"
-                                   class="w-16 sm:w-20 px-1.5 py-0.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg text-[11px] text-right font-bold">
-                            <button onclick="deleteShoppingItem(${item.id})" class="text-slate-400 hover:text-rose-500 px-1">
-                                <i class="fa-solid fa-xmark text-xs"></i>
-                            </button>
-                        </div>
+            : roomItems.map(item => `
+                <div class="flex items-center justify-between gap-2 py-1.5 px-2.5 rounded-xl border ${item.checked ? 'bg-indigo-50/70 dark:bg-indigo-900/30 border-indigo-200 dark:border-indigo-700' : 'bg-slate-50 dark:bg-slate-900/50 border-slate-100 dark:border-slate-700'}">
+                    <label class="flex items-center gap-2 flex-1 cursor-pointer min-w-0">
+                        <input type="checkbox" ${item.checked ? 'checked' : ''} onchange="toggleShoppingItem(${item.id})" class="w-3.5 h-3.5 rounded text-indigo-600">
+                        <span class="text-xs font-medium truncate ${item.checked ? 'font-bold text-indigo-700 dark:text-indigo-300' : 'text-slate-700 dark:text-slate-200'}">${item.name}</span>
+                    </label>
+                    <div class="flex items-center gap-1.5">
+                        <input type="number" inputmode="decimal" step="0.01" min="0" value="${item.price || ''}" placeholder="0"
+       oninput="updateShoppingItemPrice(${item.id}, this.value)"
+       class="w-20 px-2 py-0.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-600 rounded-lg text-[11px] text-right font-bold">
+                        <button onclick="deleteShoppingItem(${item.id})" class="text-slate-400 hover:text-rose-500 px-1">
+                            <i class="fa-solid fa-xmark text-xs"></i>
+                        </button>
                     </div>
-                `;
-            }).join('');
+                </div>
+            `).join('');
 
         return `
             <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200/90 dark:border-slate-700 shadow-sm flex flex-col justify-between overflow-hidden">
-                <div class="px-4 py-3 bg-slate-50 dark:bg-slate-700/40 border-b border-slate-200/70 dark:border-slate-700 flex items-center justify-between gap-2">
-                    <div class="flex items-center gap-2 flex-wrap">
+                <div class="px-4 py-3 bg-slate-50 dark:bg-slate-700/40 border-b border-slate-200/70 dark:border-slate-700 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
                         <span class="text-lg">${room.icon}</span>
                         <h3 class="font-bold text-sm text-slate-900 dark:text-white">${room.name}</h3>
-                        ${plannedCount > 0 ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300">📋 ${plannedCount} faltam</span>` : ''}
-                        <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300">
-                            🛒 ${cartCount}
+                        <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-700 dark:bg-indigo-900/50 dark:text-indigo-300">
+                            ${checkedCount} no carrinho
                         </span>
                     </div>
                     <div class="flex items-center gap-1">
@@ -1143,8 +1086,7 @@ function renderRoomsGrid() {
                 </div>
 
                 <form onsubmit="addItemToRoom(event, '${room.id}')" class="p-2.5 bg-slate-50/70 dark:bg-slate-900/40 border-t border-slate-100 dark:border-slate-700 flex gap-1.5">
-                    <input type="text" id="quick-input-${room.id}" placeholder="${t.quickAddPlaceholder}" class="flex-1 min-w-0 px-3 py-1.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs">
-                    <input type="number" inputmode="numeric" id="quick-qty-${room.id}" min="1" value="1" title="Quantidade" class="w-12 px-1.5 py-1.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs text-center font-bold">
+                    <input type="text" id="quick-input-${room.id}" placeholder="${t.quickAddPlaceholder}" class="flex-1 px-3 py-1.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs">
                     <button type="submit" class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold transition">
                         <i class="fa-solid fa-plus"></i>
                     </button>
@@ -1155,27 +1097,24 @@ function renderRoomsGrid() {
 }
 
 function checkoutShoppingList() {
-    const cartItems = shoppingItems.filter(i => i.inCart);
-    if (cartItems.length === 0) {
-        alert("Coloque pelo menos um item no carrinho (ícone verde) antes de concluir.");
+    const checkedItems = shoppingItems.filter(i => i.checked);
+    if (checkedItems.length === 0) {
+        alert("Marque pelo menos um item no carrinho antes de concluir.");
         return;
     }
 
-    const total = cartItems.reduce((sum, i) => sum + (Number(i.price || 0) * Math.max(1, Number(i.qty) || 1)), 0);
+    const total = checkedItems.reduce((sum, i) => sum + Number(i.price || 0), 0);
     if (total <= 0) {
-        alert("Informe o valor dos produtos no carrinho para lançar a despesa.");
+        alert("Informe o valor dos produtos marcados para lançar a despesa.");
         return;
     }
 
-    const itemsSummary = cartItems.map(i => {
-        const qty = Math.max(1, Number(i.qty) || 1);
-        return qty > 1 ? `${qty}x ${i.name}` : i.name;
-    }).join(', ');
+    const itemsSummary = checkedItems.map(i => i.name).join(', ');
     const todayStr = new Date().toISOString().split('T')[0];
 
     transactions.push({
         id: Date.now(),
-        description: `Compras (${cartItems.length} itens)`,
+        description: `Compras (${checkedItems.length} itens)`,
         amount: total,
         currency: currentCurrency,
         date: todayStr,
@@ -1187,16 +1126,15 @@ function checkoutShoppingList() {
     });
 
     shoppingItems.forEach(item => {
-        if (item.inCart) {
-            item.inCart = false;
-            item.planned = false;
+        if (item.checked) {
+            item.checked = false;
             item.price = 0;
-            item.qty = 1;
         }
     });
 
     pushStateToCloud();
     populateMonthFilterOptions(todayStr.substring(0, 7));
+    populateYearFilterOptions(todayStr.substring(0, 4));
     renderDashboard();
     renderTransactionsTable();
     renderShoppingModule();
@@ -1228,7 +1166,8 @@ function switchCurrency(code) {
     const txCurrSelect = document.getElementById('tx-currency');
     if (txCurrSelect) txCurrSelect.value = code;
 
-    populateMonthFilterOptions();
+    populateMonthFilterOptions(null, true);
+    populateYearFilterOptions(null, true);
     renderWalletCards();
     renderDashboard();
     renderTransactionsTable();
@@ -1291,8 +1230,12 @@ function selectLanguage(lang) {
     const menu = document.getElementById('lang-dropdown-menu');
     if (menu) menu.classList.add('hidden');
 
+    const prevMonth = document.getElementById('dash-month-filter')?.value || null;
+    const prevYear = document.getElementById('annual-year-filter')?.value || null;
+
     updateLanguage();
-    populateMonthFilterOptions();
+    populateMonthFilterOptions(prevMonth);
+    populateYearFilterOptions(prevYear);
     renderDashboard();
     renderTransactionsTable();
     renderShoppingModule();
@@ -1377,6 +1320,17 @@ function updateLanguage() {
         const el = document.getElementById(id);
         if (el) el.innerText = elementsMap[id];
     });
+    const txStatusSelect = document.getElementById('tx-status');
+    if (txStatusSelect) {
+        txStatusSelect.options[0].text = t.optStatusPaid;
+        txStatusSelect.options[1].text = t.optStatusPending;
+    }
+
+    const txFilterStatus = document.getElementById('tx-filter-status');
+    if (txFilterStatus) {
+        txFilterStatus.options[1].text = `✅ ${t.statusPaid}`;
+        txFilterStatus.options[2].text = `⏳ ${t.statusPending}`;
+    }
 
     document.querySelectorAll('.lbl-btn-new-tx-sub').forEach(el => el.innerText = t.btnNewTx);
     updateCategoryDropdowns();
@@ -1384,17 +1338,19 @@ function updateLanguage() {
     renderModalTargetsList();
     updateTargetAssignDropdown();
     updateSaveIndicator();
+
+    
 }
 
-function populateMonthFilterOptions(selectedMonthValue = null) {
+function populateMonthFilterOptions(selectedMonthValue = null, isInitialLoad = false) {
     const filterSelect = document.getElementById('dash-month-filter');
     if (!filterSelect) return;
 
-    const currentSelected = selectedMonthValue || filterSelect.value || 'ALL';
+    const currentSelected = selectedMonthValue || (!isInitialLoad ? filterSelect.value : null);
     const t = i18n[currentLang] || i18n['pt-BR'];
 
     const monthsSet = new Set();
-    transactions.filter(tx => tx.currency === currentCurrency).forEach(tx => {
+    transactions.filter(tx => (tx.currency || 'BRL') === currentCurrency).forEach(tx => {
         if (tx.date && tx.date.length >= 7) monthsSet.add(tx.date.substring(0, 7));
     });
 
@@ -1406,10 +1362,46 @@ function populateMonthFilterOptions(selectedMonthValue = null) {
         const langLocale = currentLang === 'ja' ? 'ja-JP' : currentLang === 'es' ? 'es-ES' : currentLang === 'en' ? 'en-US' : 'pt-BR';
         const monthName = new Date(year, month - 1).toLocaleString(langLocale, { month: 'long' });
         const capitalized = monthName.charAt(0).toUpperCase() + monthName.slice(1);
-        filterSelect.innerHTML += `<option value="${m}">${capitalized} / ${year}</option>`;
+        const label = currentLang === 'ja' ? `${Number(month)}月 / ${year}` : `${capitalized} / ${year}`;
+        filterSelect.innerHTML += `<option value="${m}">${label}</option>`;
     });
 
-    filterSelect.value = Array.from(filterSelect.options).some(opt => opt.value === currentSelected) ? currentSelected : 'ALL';
+    if (currentSelected && Array.from(filterSelect.options).some(opt => opt.value === currentSelected)) {
+        filterSelect.value = currentSelected;
+    } else if (sortedMonths.length > 0) {
+        const currentMonthStr = new Date().toISOString().substring(0, 7);
+        filterSelect.value = sortedMonths.includes(currentMonthStr) ? currentMonthStr : sortedMonths[0];
+    } else {
+        filterSelect.value = 'ALL';
+    }
+}
+
+function populateYearFilterOptions(selectedYearValue = null, isInitialLoad = false) {
+    const yearSelect = document.getElementById('annual-year-filter');
+    if (!yearSelect) return;
+
+    const currentSelected = selectedYearValue || (!isInitialLoad ? yearSelect.value : null);
+    const t = i18n[currentLang] || i18n['pt-BR'];
+    const currentYear = String(new Date().getFullYear());
+
+    const yearsSet = new Set([currentYear]);
+    transactions
+        .filter(tx => (tx.currency || 'BRL') === currentCurrency && tx.date && tx.date.length >= 4)
+        .forEach(tx => yearsSet.add(tx.date.substring(0, 4)));
+
+    const sortedYears = Array.from(yearsSet).sort((a, b) => Number(b) - Number(a));
+    yearSelect.innerHTML = `<option value="ALL">${t.allYears}</option>`;
+
+    sortedYears.forEach(y => {
+        const label = currentLang === 'ja' ? `${y}年` : y;
+        yearSelect.innerHTML += `<option value="${y}">${label}</option>`;
+    });
+
+    if (currentSelected && Array.from(yearSelect.options).some(opt => opt.value === currentSelected)) {
+        yearSelect.value = currentSelected;
+    } else {
+        yearSelect.value = currentYear;
+    }
 }
 
 function renderDashboard() {
@@ -1431,7 +1423,7 @@ function renderDashboard() {
     const filteredTx = transactions.filter(tx => {
         if ((tx.currency || 'BRL') !== currentCurrency) return false;
         if (selectedMonth === 'ALL') return true;
-        return tx.date && tx.date.startsWith(selectedMonth);
+        return tx.date && tx.date.substring(0, 7) === selectedMonth;
     });
 
     filteredTx.forEach(tx => {
@@ -1439,8 +1431,9 @@ function renderDashboard() {
         const amount = Number(tx.amount || 0);
         if (cat) {
             const catTranslatedName = getCategoryName(cat);
-            if (cat.type === 'Receita') totalIncome += amount;
-            else {
+            if (cat.type === 'Receita') {
+                totalIncome += amount;
+            } else {
                 totalExpense += amount;
                 expenseByCatMap[catTranslatedName] = (expenseByCatMap[catTranslatedName] || 0) + amount;
             }
@@ -1491,18 +1484,32 @@ function renderDashboard() {
 function renderChart(dataMap) {
     const canvas = document.getElementById('expensesChart');
     if (!canvas) return;
+
+    const existingChart = Chart.getChart(canvas);
+    if (existingChart) existingChart.destroy();
+    if (myChart) {
+        myChart.destroy();
+        myChart = null;
+    }
+
     const ctx = canvas.getContext('2d');
     const labels = Object.keys(dataMap);
     const values = Object.values(dataMap);
     const colors = ['#6366f1', '#ec4899', '#8b5cf6', '#10b981', '#f59e0b', '#3b82f6', '#06b6d4', '#f43f5e'];
     const total = values.reduce((a, b) => a + b, 0);
 
-    if (myChart) myChart.destroy();
     if (labels.length === 0) {
         myChart = new Chart(ctx, {
             type: 'doughnut',
-            data: { labels: ['N/A'], datasets: [{ data: [1], backgroundColor: ['#e2e8f0'] }] },
-            options: { responsive: true, maintainAspectRatio: false }
+            data: { labels: ['Sem despesas'], datasets: [{ data: [1], backgroundColor: ['#e2e8f0'], borderWidth: 0 }] },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    datalabels: { display: false },
+                    tooltip: { enabled: false }
+                }
+            }
         });
         return;
     }
@@ -1512,16 +1519,40 @@ function renderChart(dataMap) {
         type: 'doughnut',
         data: {
             labels,
-            datasets: [{ data: values, backgroundColor: colors.slice(0, labels.length), borderWidth: 2, borderColor: '#ffffff' }]
+            datasets: [{
+                data: values,
+                backgroundColor: colors.slice(0, labels.length),
+                borderWidth: 2,
+                borderColor: '#ffffff'
+            }]
         },
         plugins,
         options: {
             responsive: true,
             maintainAspectRatio: false,
             animation: false,
+            layout: {
+                padding: 10
+            },
             plugins: {
-                legend: { position: 'right' },
+                legend: {
+                    position: 'right',
+                    labels: {
+                        boxWidth: 12,
+                        padding: 12
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            const val = context.parsed || 0;
+                            const pct = total > 0 ? ((val / total) * 100).toFixed(1) : 0;
+                            return ` ${context.label}: ${formatCurrency(val)} (${pct}%)`;
+                        }
+                    }
+                },
                 datalabels: {
+                    display: true,
                     color: '#fff',
                     font: { weight: 'bold', size: 11 },
                     formatter: (value) => {
@@ -1536,51 +1567,151 @@ function renderChart(dataMap) {
 
 function renderAnnualChart() {
     const canvas = document.getElementById('annualExpensesChart');
-    const yearSelect = document.getElementById('annual-year-filter');
-    if (!canvas || !yearSelect) return;
+    if (!canvas) return;
+
+    const existingAnnualChart = Chart.getChart(canvas);
+    if (existingAnnualChart) existingAnnualChart.destroy();
+    if (annualChart) {
+        annualChart.destroy();
+        annualChart = null;
+    }
 
     const t = i18n[currentLang] || i18n['pt-BR'];
-    const currentYear = String(new Date().getFullYear());
-    const yearsSet = new Set([currentYear]);
-    transactions.filter(tx => (tx.currency || 'BRL') === currentCurrency && tx.date).forEach(tx => yearsSet.add(tx.date.substring(0, 4)));
+    const yearSelect = document.getElementById('annual-year-filter');
+    const selectedYear = yearSelect ? yearSelect.value : 'ALL';
 
-    const sortedYears = Array.from(yearsSet).sort().reverse();
-    const prevSelectedYear = yearSelect.value;
-    yearSelect.innerHTML = `<option value="ALL">${t.allYears}</option>` + sortedYears.map(y => `<option value="${y}">${y}</option>`).join('');
-    yearSelect.value = (prevSelectedYear === 'ALL' || sortedYears.includes(prevSelectedYear)) ? prevSelectedYear : currentYear;
+    let labels = [];
+    let incomeData = [];
+    let expensesData = [];
 
-    const selectedYear = yearSelect.value;
-    const monthlyExpenses = new Array(12).fill(0);
-    const monthlyIncome = new Array(12).fill(0);
+    if (selectedYear === 'ALL') {
+        // Modo "Todos os Anos": compara o total consolidado de cada ano lado a lado
+        const currentYear = String(new Date().getFullYear());
+        const yearsSet = new Set([currentYear]);
 
-    transactions.forEach(tx => {
-        if ((tx.currency || 'BRL') !== currentCurrency || !tx.date || tx.date.length < 7) return;
-        if (selectedYear !== 'ALL' && !tx.date.startsWith(selectedYear)) return;
-        const mIdx = parseInt(tx.date.substring(5, 7), 10) - 1;
-        if (mIdx < 0 || mIdx > 11) return;
-        const cat = categories.find(c => c.id === Number(tx.categoryId));
-        if (cat && cat.type === 'Receita') monthlyIncome[mIdx] += Number(tx.amount || 0);
-        else monthlyExpenses[mIdx] += Number(tx.amount || 0);
-    });
+        transactions
+            .filter(tx => (tx.currency || 'BRL') === currentCurrency && tx.date && tx.date.length >= 4)
+            .forEach(tx => yearsSet.add(tx.date.substring(0, 4)));
 
-    const langLocale = currentLang === 'ja' ? 'ja-JP' : currentLang === 'es' ? 'es-ES' : currentLang === 'en' ? 'en-US' : 'pt-BR';
-    const refYear = selectedYear === 'ALL' ? Number(currentYear) : Number(selectedYear);
-    const monthLabels = Array.from({ length: 12 }, (_, i) => new Date(refYear, i, 1).toLocaleString(langLocale, { month: 'short' }));
+        const sortedYears = Array.from(yearsSet).sort((a, b) => Number(a) - Number(b));
+        const yearlyExpensesMap = {};
+        const yearlyIncomeMap = {};
 
-    if (annualChart) annualChart.destroy();
+        sortedYears.forEach(y => {
+            yearlyExpensesMap[y] = 0;
+            yearlyIncomeMap[y] = 0;
+        });
+
+        transactions.forEach(tx => {
+            if ((tx.currency || 'BRL') !== currentCurrency || !tx.date || tx.date.length < 4) return;
+            const year = tx.date.substring(0, 4);
+            if (!(year in yearlyExpensesMap)) return;
+
+            const cat = categories.find(c => c.id === Number(tx.categoryId));
+            const amount = Number(tx.amount || 0);
+
+            if (cat && cat.type === 'Receita') yearlyIncomeMap[year] += amount;
+            else yearlyExpensesMap[year] += amount;
+        });
+
+        labels = sortedYears.map(y => (currentLang === 'ja' ? `${y}年` : y));
+        incomeData = sortedYears.map(y => yearlyIncomeMap[y]);
+        expensesData = sortedYears.map(y => yearlyExpensesMap[y]);
+    } else {
+        // Modo "Ano Específico": mostra os 12 meses (Jan a Dez) apenas daquele ano
+        labels = t.monthsShort || ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+        incomeData = new Array(12).fill(0);
+        expensesData = new Array(12).fill(0);
+
+        transactions.forEach(tx => {
+            if ((tx.currency || 'BRL') !== currentCurrency || !tx.date || tx.date.length < 7) return;
+            if (tx.date.substring(0, 4) !== selectedYear) return;
+
+            const monthIndex = parseInt(tx.date.substring(5, 7), 10) - 1;
+            if (monthIndex < 0 || monthIndex > 11) return;
+
+            const cat = categories.find(c => c.id === Number(tx.categoryId));
+            const amount = Number(tx.amount || 0);
+
+            if (cat && cat.type === 'Receita') incomeData[monthIndex] += amount;
+            else expensesData[monthIndex] += amount;
+        });
+    }
+
+    const isDark = document.documentElement.classList.contains('dark');
+    const textColor = isDark ? '#cbd5e1' : '#475569';
+    const gridColor = isDark ? 'rgba(148, 163, 184, 0.15)' : 'rgba(148, 163, 184, 0.2)';
+
     annualChart = new Chart(canvas.getContext('2d'), {
         type: 'bar',
         data: {
-            labels: monthLabels,
+            labels,
             datasets: [
-                { label: t.chartExpensesLabel, data: monthlyExpenses, backgroundColor: '#f43f5e', borderRadius: 6, maxBarThickness: 28 },
-                { label: t.chartIncomeLabel, data: monthlyIncome, backgroundColor: '#10b981', borderRadius: 6, maxBarThickness: 28 }
+                {
+                    label: t.chartIncomeLabel,
+                    data: incomeData,
+                    backgroundColor: '#10b981',
+                    borderRadius: 6,
+                    maxBarThickness: 38
+                },
+                {
+                    label: t.chartExpensesLabel,
+                    data: expensesData,
+                    backgroundColor: '#f43f5e',
+                    borderRadius: 6,
+                    maxBarThickness: 38
+                }
             ]
         },
         options: {
             responsive: true,
             maintainAspectRatio: false,
-            scales: { y: { beginAtZero: true } }
+            interaction: {
+                mode: 'index',
+                intersect: false
+            },
+            plugins: {
+                datalabels: {
+                    display: false
+                },
+                legend: {
+                    position: 'top',
+                    labels: {
+                        color: textColor,
+                        font: { weight: 'bold', size: 12 }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            return `${context.dataset.label}: ${formatCurrency(context.parsed.y)}`;
+                        }
+                    }
+                }
+            },
+            scales: {
+                x: {
+                    ticks: {
+                        color: textColor,
+                        font: { weight: 'bold', size: 12 }
+                    },
+                    grid: {
+                        display: false
+                    }
+                },
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        color: textColor,
+                        callback: function(value) {
+                            return formatCurrency(value);
+                        }
+                    },
+                    grid: {
+                        color: gridColor
+                    }
+                }
+            }
         }
     });
 }
@@ -1679,6 +1810,7 @@ function saveTransaction(e) {
     pushStateToCloud();
 
     populateMonthFilterOptions(date.substring(0, 7));
+    populateYearFilterOptions(date.substring(0, 4));
     renderWalletCards();
     renderDashboard();
     renderTransactionsTable();
@@ -1837,6 +1969,7 @@ function deleteTransaction(id) {
         transactions = transactions.filter(tx => tx.id !== Number(id));
         pushStateToCloud();
         populateMonthFilterOptions();
+        populateYearFilterOptions();
         renderDashboard();
         renderTransactionsTable();
     }
@@ -1964,7 +2097,7 @@ function sendByEmail() {
 
 function exportBackup() {
     const backupData = {
-        version: "3.0",
+        version: "3.2",
         exportDate: new Date().toISOString(),
         categories,
         methods,
